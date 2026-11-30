@@ -11,7 +11,7 @@
       "b": "____-w8AAPy7-92__7ve___________ufvfv_673_3__P_wPAJQEWAETEBAAKEBgBQAHIBCyAGtJAIAVMAEBAYACBFYAcAACIQswAPUAKwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAP",
       "t": "Muscle Set 1",
       "lm": "shown",
-      "x": false,
+      "x": true,
       "gm": true,
       "te": true,
       "ca": true,
@@ -162,6 +162,7 @@
       "t": "Muscle Set 2",
       "lm": "shown",
       "x": false,
+      "gm": false,
       "te": true,
       "ca": true,
       "sb": true,
@@ -191,10 +192,10 @@
     }
   ],
   "sp": {
-    "ss": true,
-    "st": true,
-    "sn": true,
-    "sl": true,
+    "ss": false,
+    "st": false,
+    "sn": false,
+    "sl": false,
     "ll": true,
     "ex": true,
     "ot": true,
@@ -216,7 +217,16 @@
     "tracking": "local",
     "practicalOnly": false,
     "markerStyle": "question-label",
-    "chapterRules": null
+    "chapterRules": [
+      {
+        "source": "auto",
+        "keys": []
+      },
+      {
+        "source": "auto",
+        "keys": []
+      }
+    ]
   },
   "guided": {
     "free": false,
