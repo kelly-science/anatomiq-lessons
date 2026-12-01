@@ -194,7 +194,7 @@
   "sp": {
     "ss": false,
     "st": false,
-    "sn": false,
+    "sn": true,
     "sl": false,
     "ll": true,
     "ex": true,
