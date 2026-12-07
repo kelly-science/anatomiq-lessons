@@ -8,11 +8,11 @@
       "m": "systems",
       "n": 1484,
       "f": "bghen3",
-      "b": "____-w8AAPy7-92__7ve___________ufvfv_673_3__P_wPAJQEWAFxEBAAKEBgBQAHIBCyAGtJAIAVMAEBAYACBFYAcAACIQswAPUAKwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAA",
+      "b": "____-w8AAPy7-92__7ve___________ufvfv_673_3__P_wPAJQEWAFwABAAKEBgBQAHIBCyAGtJAIAVIAEAAYACBFYAcAACIQswAPUAKwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAA",
       "t": "Muscle Set 1",
       "lm": "shown",
       "x": false,
-      "gm": false,
+      "gm": true,
       "te": true,
       "ca": true,
       "sb": true,
@@ -72,8 +72,8 @@
             878.5
           ],
           "t": "Right Orbicularis oculi",
-          "dx": 24,
-          "dy": -31,
+          "dx": -17,
+          "dy": -36.1,
           "g": [
             {
               "s": 540,
@@ -128,8 +128,8 @@
             -682.5
           ],
           "t": "Right Trapezius",
-          "dx": 24,
-          "dy": -31,
+          "dx": -51.6,
+          "dy": -13.7,
           "g": [
             {
               "s": 283,
