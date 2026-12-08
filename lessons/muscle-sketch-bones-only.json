@@ -1,0 +1,78 @@
+{
+  "v": 2,
+  "t": "Muscle Sketch - Bones Only",
+  "start": 0,
+  "chapters": [
+    {
+      "v": 1,
+      "m": "systems",
+      "n": 1484,
+      "f": "bghen3",
+      "b": "____-w8AAPy7-92__7ve___________ufvfv_673_3__DwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAA",
+      "t": "Chapter 1",
+      "lm": "shown",
+      "x": false,
+      "gm": false,
+      "te": true,
+      "ca": true,
+      "sb": true,
+      "dm": false,
+      "sm": false,
+      "dg": false,
+      "cv": false,
+      "rs": false,
+      "nv": false,
+      "ur": false,
+      "ly": false,
+      "cn": false,
+      "cm": true,
+      "ey": false,
+      "ci": true,
+      "ro": 1,
+      "hd": false,
+      "cam": [
+        1.92628,
+        0.78033,
+        2.17506,
+        0.01264,
+        0.78033,
+        0.01005
+      ],
+      "labels": []
+    }
+  ],
+  "sp": {
+    "ss": true,
+    "st": true,
+    "sn": true,
+    "sl": true,
+    "ll": true,
+    "ex": true,
+    "ot": true,
+    "ht": false,
+    "hm": false,
+    "hh": false,
+    "sc": true,
+    "bg": "classic"
+  },
+  "practical": {
+    "on": false,
+    "count": 15,
+    "off": [],
+    "chapters": null,
+    "graded": false,
+    "assessmentChapters": null,
+    "studentChoice": false,
+    "allowRetakes": false,
+    "tracking": "local",
+    "practicalOnly": false,
+    "markerStyle": "question-label",
+    "chapterRules": null
+  },
+  "guided": {
+    "free": false,
+    "chapters": [
+      []
+    ]
+  }
+}
