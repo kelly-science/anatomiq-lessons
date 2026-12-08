@@ -42,16 +42,16 @@
     }
   ],
   "sp": {
-    "ss": true,
-    "st": true,
+    "ss": false,
+    "st": false,
     "sn": true,
-    "sl": true,
-    "ll": true,
+    "sl": false,
+    "ll": false,
     "ex": true,
-    "ot": true,
+    "ot": false,
     "ht": false,
-    "hm": false,
-    "hh": false,
+    "hm": true,
+    "hh": true,
     "sc": true,
     "bg": "classic"
   },
