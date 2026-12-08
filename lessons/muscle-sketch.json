@@ -1,0 +1,128 @@
+{
+  "v": 2,
+  "t": "Muscle Sketch",
+  "start": 0,
+  "chapters": [
+    {
+      "v": 1,
+      "m": "systems",
+      "n": 1484,
+      "f": "bghen3",
+      "b": "ZBOA-QYAANioagEgxKtSPYA2AMQmAAAAAAAAAAAAAHCvG9QAAIQAWAASAAAACAAABAADIACQACgIAAAAAAAAAAAAAAAAAAAAAAAAAFEACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAA",
+      "t": "Shoulder, elbow, wrist",
+      "lm": "shown",
+      "x": true,
+      "gm": true,
+      "te": true,
+      "ca": true,
+      "sb": true,
+      "dm": true,
+      "sm": true,
+      "dg": false,
+      "cv": false,
+      "rs": false,
+      "nv": false,
+      "ur": false,
+      "ly": false,
+      "cn": false,
+      "cm": true,
+      "ey": false,
+      "ci": true,
+      "ro": 1,
+      "hd": false,
+      "cam": [
+        -0.05819,
+        1.11813,
+        1.29624,
+        0.07496,
+        1.09033,
+        0.06642
+      ],
+      "labels": []
+    },
+    {
+      "v": 1,
+      "m": "systems",
+      "n": 1484,
+      "f": "bghen3",
+      "b": "mAyAUQIAAOQTkRQAJZCUEgDJADUZADAAIAAAASAEBDCiCgAAAEDAAwCBAIANBAAAAJIQEQEA9BAEAAAAAAAAAEAAAAAAAQAAAAABAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "t": "Muscle Set 2",
+      "lm": "shown",
+      "x": false,
+      "gm": false,
+      "te": true,
+      "ca": true,
+      "sb": true,
+      "dm": true,
+      "sm": true,
+      "dg": false,
+      "cv": false,
+      "rs": false,
+      "nv": false,
+      "ur": false,
+      "ly": false,
+      "cn": false,
+      "cm": true,
+      "ey": false,
+      "ci": true,
+      "ro": 1,
+      "hd": false,
+      "cam": [
+        0.27128,
+        0.60019,
+        2.50237,
+        -0.06593,
+        0.509,
+        0.14711
+      ],
+      "labels": [],
+      "fa": [
+        518
+      ]
+    }
+  ],
+  "sp": {
+    "ss": false,
+    "st": false,
+    "sn": true,
+    "sl": false,
+    "ll": true,
+    "ex": true,
+    "ot": true,
+    "ht": false,
+    "hm": false,
+    "hh": false,
+    "sc": true,
+    "bg": "classic"
+  },
+  "practical": {
+    "on": false,
+    "count": 15,
+    "off": [],
+    "chapters": null,
+    "graded": false,
+    "assessmentChapters": null,
+    "studentChoice": false,
+    "allowRetakes": false,
+    "tracking": "local",
+    "practicalOnly": false,
+    "markerStyle": "question-label",
+    "chapterRules": [
+      {
+        "source": "auto",
+        "keys": []
+      },
+      {
+        "source": "auto",
+        "keys": []
+      }
+    ]
+  },
+  "guided": {
+    "free": false,
+    "chapters": [
+      [],
+      []
+    ]
+  }
+}
