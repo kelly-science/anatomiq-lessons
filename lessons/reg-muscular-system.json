@@ -45,7 +45,7 @@
       "m": "systems",
       "n": 1484,
       "f": "bghen3",
-      "b": "____-w8AAPy7-92__7ve___________ufvfv_673_3__DwAAAEDCAwCDAIANBAAAAJIQEQEA9JAkAAAAMAgA2EAAAAAgCRERAEAPAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAA",
+      "b": "____-w8AAPy7-92__7ve___________ufvfv_673_3__DwAAAEDCAwCDAIAJBAAAAJIQEQEA9JAkAAQAMAAA2EAAAAAgCRERAEAPAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAA",
       "t": "Muscle Set 2",
       "lm": "shown",
       "x": false,
@@ -75,7 +75,87 @@
         0.54252,
         0.02816
       ],
-      "labels": []
+      "labels": [
+        {
+          "s": 311,
+          "qi": "q-65d7281c-e65b-469f-8c3c-dfd5894e7986",
+          "p": [
+            516.64416,
+            7591.18302,
+            522.77012
+          ],
+          "t": "Adductor group",
+          "dx": 12.7,
+          "dy": -69,
+          "d": "Click to find the muscles in this group.",
+          "ln": [
+            0.28186,
+            0.01899,
+            0.95927
+          ],
+          "g": [
+            {
+              "s": 312,
+              "p": [
+                216.67145,
+                7228.4865,
+                217.66078
+              ],
+              "ln": [
+                -0.80137,
+                -0.11164,
+                0.58766
+              ]
+            },
+            {
+              "s": 310,
+              "p": [
+                543.66616,
+                8278.97964,
+                399.98036
+              ],
+              "ln": [
+                0.42437,
+                0.02953,
+                0.90501
+              ]
+            }
+          ],
+          "gn": 1,
+          "fv": [
+            -0.09008,
+            -0.01559,
+            0.99581
+          ],
+          "fd": 0.82136,
+          "ft": [
+            -0.07269,
+            -0.00877,
+            0.02765
+          ]
+        }
+      ],
+      "sd": [
+        [
+          447,
+          "Found in the posterior leg.",
+          "The biceps femoris is part of the hamstring group."
+        ]
+      ],
+      "pc": [
+        [
+          310,
+          "#a89bdf"
+        ],
+        [
+          311,
+          "#a89bdf"
+        ],
+        [
+          312,
+          "#a89bdf"
+        ]
+      ]
     }
   ],
   "sp": {
