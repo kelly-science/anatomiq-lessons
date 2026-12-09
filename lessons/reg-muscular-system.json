@@ -8,7 +8,7 @@
       "m": "systems",
       "n": 1484,
       "f": "bghen3",
-      "b": "Z5PN-w8AANio6sm_3qta_f82NswmmzaqevKv96pW_3__P_wPAJQEWAESABAAKEBgBQAHIBCyAGtJAIAVIAEAAYACBFYAcAACIQswAPUAKwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAP",
+      "b": "Z5PN-w8AANio6sm_3qta_f82NswmmzaqevKv96pW_3__L3wPAJQEWAESABAACEBgBQAHABCyAGtJAIAVIAEAAYACBFYAcAACIQswALUAKwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAN",
       "t": "Muscle Set 1",
       "lm": "shown",
       "x": true,
@@ -45,7 +45,7 @@
       "m": "systems",
       "n": 1484,
       "f": "bghen3",
-      "b": "mGyyUQIAAOQTkRQAJRCUEgDJyTfZZPlEJAVACQSlBDCgCgAAAEDAAwCAAIAJBAAAABIQAAEAEIAEAAAAEAAA2EAAAAAgCRABAEAPAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "b": "mGyyUQIAAOQTkRQAJRCUEgDJyTfZZPlEJAVACQSlBDCgCgAAAEDAAwCAAIAJBAAAABIAAAEAEIAEAAAAEAAA2EAAAAAgCREBAEAPAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
       "t": "Muscle Set 2",
       "lm": "shown",
       "x": false,
@@ -85,8 +85,8 @@
             522.77012
           ],
           "t": "Adductor group",
-          "dx": 23.9,
-          "dy": -82.2,
+          "dx": 8.9,
+          "dy": -77.1,
           "d": "Click to find the muscles in this group.",
           "ln": [
             0.28186,
@@ -143,8 +143,8 @@
             619.82368
           ],
           "t": "Quadriceps group",
-          "dx": -166.8,
-          "dy": -49.2,
+          "dx": -127.8,
+          "dy": -47.9,
           "ln": [
             0.0698,
             -0.26213,
@@ -251,9 +251,29 @@
       ],
       "sd": [
         [
+          354,
+          "",
+          "Latin for slender, slim, or thin."
+        ],
+        [
+          404,
+          "",
+          "A strap - like muscle that has an S shape."
+        ],
+        [
           447,
           "Found in the posterior leg.",
           "The biceps femoris is part of the hamstring group."
+        ],
+        [
+          510,
+          "",
+          "Latin for slender, slim, or thin."
+        ],
+        [
+          560,
+          "",
+          "A strap - like muscle that has an S shape."
         ]
       ],
       "pc": [
