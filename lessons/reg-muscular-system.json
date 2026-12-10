@@ -93,7 +93,7 @@
           "t": "Adductor group",
           "dx": 3.7,
           "dy": -87.7,
-          "d": "Click to find the muscles in this group.",
+          "d": "There are three muscles in this group. Click to identify the muscles.",
           "ln": [
             0.28186,
             0.01899,
@@ -149,8 +149,9 @@
             619.82368
           ],
           "t": "Quadriceps group",
-          "dx": -127.8,
-          "dy": -47.9,
+          "dx": -16.8,
+          "dy": -43.2,
+          "d": "Hint: remove the rectus femoris to view one of the quads.",
           "ln": [
             0.0698,
             -0.26213,
@@ -257,9 +258,24 @@
       ],
       "sd": [
         [
-          354,
+          302,
           "",
+          "Notes: Common name: calf muscle."
+        ],
+        [
+          305,
+          "",
+          "Notes: Common name: calf muscle."
+        ],
+        [
+          354,
+          "Medial muscle in the leg.",
           "Latin for slender, slim, or thin."
+        ],
+        [
+          399,
+          "",
+          "Part of the quadriceps group."
         ],
         [
           404,
@@ -267,19 +283,54 @@
           "A strap - like muscle that has an S shape."
         ],
         [
+          438,
+          "",
+          "Part of the quadriceps group."
+        ],
+        [
+          439,
+          "",
+          "Part of the quadriceps group."
+        ],
+        [
           447,
           "Found in the posterior leg.",
           "The biceps femoris is part of the hamstring group."
         ],
         [
-          510,
+          450,
           "",
+          "Common name: calf muscle."
+        ],
+        [
+          453,
+          "",
+          "Common name: calf muscle."
+        ],
+        [
+          510,
+          "Medial muscle in the leg.",
           "Latin for slender, slim, or thin."
+        ],
+        [
+          555,
+          "",
+          "Part of the quadriceps group."
         ],
         [
           560,
           "",
           "A strap - like muscle that has an S shape."
+        ],
+        [
+          594,
+          "",
+          "Part of the quadriceps group."
+        ],
+        [
+          595,
+          "",
+          "Part of the quadriceps group."
         ]
       ],
       "pc": [
