@@ -268,6 +268,11 @@
           "Notes: Common name: calf muscle."
         ],
         [
+          337,
+          "",
+          "This muscle is responsible for eversion of the foot."
+        ],
+        [
           354,
           "Medial muscle in the leg.",
           "Latin for slender, slim, or thin."
@@ -306,6 +311,11 @@
           453,
           "",
           "Common name: calf muscle."
+        ],
+        [
+          493,
+          "",
+          "This muscle is responsible for eversion of the foot."
         ],
         [
           510,
@@ -392,7 +402,7 @@
     "bg": "classic"
   },
   "practical": {
-    "on": false,
+    "on": true,
     "count": 15,
     "off": [],
     "chapters": null,
@@ -405,12 +415,101 @@
     "markerStyle": "question-label",
     "chapterRules": [
       {
-        "source": "auto",
-        "keys": []
+        "source": "custom",
+        "keys": [
+          "s:1482",
+          "s:1483",
+          "s:1480",
+          "s:443",
+          "s:446",
+          "s:608",
+          "s:610",
+          "s:440",
+          "s:596",
+          "s:429",
+          "s:585",
+          "s:420",
+          "s:576",
+          "s:382",
+          "s:384",
+          "s:538",
+          "s:540",
+          "s:381",
+          "s:537",
+          "s:374",
+          "s:530",
+          "s:363",
+          "s:519",
+          "s:348",
+          "s:504",
+          "s:332",
+          "s:488",
+          "s:320",
+          "s:425",
+          "s:476",
+          "s:581",
+          "s:315",
+          "s:471",
+          "s:303",
+          "s:306",
+          "s:445",
+          "s:448",
+          "s:451",
+          "s:454",
+          "s:281",
+          "s:615",
+          "s:276",
+          "s:277",
+          "s:282",
+          "s:283",
+          "s:624",
+          "s:625",
+          "s:274",
+          "s:275",
+          "s:278",
+          "s:280",
+          "s:612",
+          "s:613"
+        ]
       },
       {
-        "source": "auto",
-        "keys": []
+        "source": "custom",
+        "keys": [
+          "l:q-65d7281c-e65b-469f-8c3c-dfd5894e7986",
+          "l:q-b00a30df-58bb-4617-8aa0-bf32d7b33feb",
+          "l:q-2b835212-86da-48b5-92a8-2db6ca8b2fd4",
+          "s:595",
+          "s:594",
+          "s:593",
+          "s:590",
+          "s:568",
+          "s:564",
+          "s:560",
+          "s:555",
+          "s:510",
+          "s:493",
+          "s:484",
+          "s:447",
+          "s:611",
+          "s:436",
+          "s:592",
+          "s:416",
+          "s:396",
+          "s:552",
+          "s:362",
+          "s:518",
+          "s:355",
+          "s:393",
+          "s:511",
+          "s:549",
+          "s:352",
+          "s:508",
+          "s:351",
+          "s:507",
+          "s:335",
+          "s:302",
+          "s:450"
+        ]
       }
     ]
   },
